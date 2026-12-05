@@ -1,0 +1,134 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="UNEB UACE 2026 Help Desk: send an enquiry or find out where to report examination malpractice.">
+  <title>Help Desk</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <h1>UNEB UACE 2026 Candidate Support Portal</h1>
+    <p class="tagline">Uganda National Examinations Board</p>
+
+    <nav aria-label="Main navigation">
+      <ul class="nav-list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="timetable.html">Timetable</a></li>
+        <li><a href="helpdesk.html" class="active" aria-current="page">Help Desk</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <section id="help-intro">
+      <h2>Help Desk</h2>
+      <p>
+        Candidates, parents and schools can send an enquiry using the form below.
+        For official information you can also visit the UNEB website.
+      </p>
+      <!-- Opens the UNEB website in a new browser tab -->
+      <button type="button" class="site-btn"
+              onclick="window.open('https://uneb.ac.ug', '_blank', 'noopener,noreferrer')">UNEB SITE</button>
+    </section>
+
+    <section id="enquiry-form">
+      <h2>Send an Enquiry</h2>
+      <p class="required-note">Fields marked <span class="req">*</span> are compulsory.</p>
+
+      <form action="#" method="post" class="enquiry-form">
+        <div class="form-grid">
+
+          <!-- Full name: compulsory, at least 3 characters -->
+          <div class="field">
+            <label for="fullname">Full name <span class="req">*</span></label>
+            <input type="text" id="fullname" name="fullname" placeholder="e.g. AYIKO JORDAN"
+                   minlength="3" autocomplete="name" required>
+          </div>
+
+          <!-- Email: compulsory, the browser checks that it is a valid email address -->
+          <div class="field">
+            <label for="email">Email address <span class="req">*</span></label>
+            <input type="email" id="email" name="email" placeholder="e.g. name@example.com"
+                   autocomplete="email" required>
+          </div>
+
+          <!-- Telephone: optional, Ugandan number starting with 0 or +256 followed by 9 digits -->
+          <div class="field">
+            <label for="phone">Telephone</label>
+            <input type="tel" id="phone" name="phone" placeholder="e.g. 0772123456"
+                   pattern="(\+256|0)[0-9]{9}"
+                   title="Enter a Ugandan number such as 0772123456 or +256772123456"
+                   autocomplete="tel">
+          </div>
+
+          <!-- District: compulsory drop-down list -->
+          <div class="field">
+            <label for="district">District <span class="req">*</span></label>
+            <select id="district" name="district" required>
+              <option value="" selected disabled>Select your district</option>
+              <option value="kampala">Kampala</option>
+              <option value="wakiso">Wakiso</option>
+              <option value="jinja">Jinja</option>
+              <option value="mbale">Mbale</option>
+              <option value="gulu">Gulu</option>
+              <option value="mbarara">Mbarara</option>
+              <option value="masaka">Masaka</option>
+              <option value="fort-portal">Fort Portal</option>
+            </select>
+          </div>
+
+          <!-- Type of person asking: radio buttons, one must be chosen -->
+          <fieldset>
+            <legend>Who is asking? <span class="req">*</span></legend>
+            <div class="choice-row">
+              <label><input type="radio" name="person" value="candidate" required> Candidate</label>
+              <label><input type="radio" name="person" value="parent"> Parent</label>
+              <label><input type="radio" name="person" value="school"> School</label>
+            </div>
+          </fieldset>
+
+          <!-- Topic of the enquiry: check boxes, tick all that apply -->
+          <fieldset>
+            <legend>Topic of the enquiry (tick all that apply)</legend>
+            <div class="choice-row">
+              <label><input type="checkbox" name="topic" value="paper-dates"> Paper dates</label>
+              <label><input type="checkbox" name="topic" value="items-allowed"> Items allowed in the room</label>
+              <label><input type="checkbox" name="topic" value="malpractice"> Report malpractice</label>
+              <label><input type="checkbox" name="topic" value="index-number"> Index number problem</label>
+              <label><input type="checkbox" name="topic" value="other"> Other</label>
+            </div>
+          </fieldset>
+
+          <!-- Message: compulsory, at least 10 characters -->
+          <div class="field full">
+            <label for="message">Your message <span class="req">*</span></label>
+            <textarea id="message" name="message" rows="5" minlength="10"
+                      placeholder="Type your enquiry here..." required></textarea>
+          </div>
+
+        </div>
+
+        <div class="btn-row">
+          <button type="submit">Submit Enquiry</button>
+          <button type="reset" class="secondary">Clear Form</button>
+        </div>
+      </form>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <address>
+      <h2>Contact UNEB</h2>
+      <p><strong>Physical address:</strong> Uganda National Examinations Board, Ntinda, Kampala, Uganda</p>
+      <p><strong>Phone:</strong> <a href="tel:+256000000000">+256 000 000 000</a></p>
+      <p><strong>Email:</strong> <a href="mailto:support@uneb.example">support@uneb.example</a></p>
+    </address>
+    <p class="copyright">&copy; 2026 Uganda National Examinations Board. All rights reserved.</p>
+  </footer>
+</body>
+</html
